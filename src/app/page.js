@@ -28,7 +28,7 @@ export default function Home() {
       tagline="Siswa kelas X SMK, calon Junior Web Developer di Kelas Industri UBIG."
       />
 
-      <section className="mt-10 textutama bg-white bg-latar rounded-xl rounded-full border-gray-300 shadow-sm p-5">
+      <section className="mt-10 textutama bg-white dark:bg-gray-800 bg-latar dark:bg-gray-900 rounded-xl rounded-full border-gray-300 dark:border-gray-600 shadow-sm p-5">
         <h2 className="mb-4 text-2xl font-bold textutama">Keahlian</h2>
         <div className="grid gap-4 md:grid-cols-3">
           {skills.map((skill) => (
@@ -38,7 +38,7 @@ export default function Home() {
       </section>
 
       <section className="mt-10">
-        <h2 className="mb-4 text-2xl font-bold text-utama">Proyek Terbaru</h2>
+        <h2 className="mb-4 text-2xl font-bold text-utama dark:text-sky-200">Proyek Terbaru</h2>
         <div className="grid gap-6 md:grid-cols-3">
           {proyekTerbaru.map((item) => (
             <ProyekCard key={item.slug} proyek={item} />

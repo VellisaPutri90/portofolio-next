@@ -22,9 +22,9 @@ const study = [
 export default function Tentang() {
     return (
         <main className="mx-auto max-w-5xl px-4 py-10">
-            <h1 className="text-3xl font-bold text-utama md:text-4xl">Tentang Saya</h1>
-                  <section className="mt-8 rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
-                    <h2 className="mb-3 text-2xl font-bold text-utama">
+            <h1 className="text-3xl font-bold text-utama dark:text-sky-200 md:text-4xl">Tentang Saya</h1>
+                  <section className="mt-8 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-6 shadow-sm">
+                    <h2 className="mb-3 text-2xl font-bold text-utama dark:text-sky-200">
                       Perkenalan
                     </h2>
                     <p className="leading-7 text-black-700">
@@ -33,11 +33,11 @@ export default function Tentang() {
                   </section>
             
                         <section className="mt-6 grid gap-6 md:grid-cols-2">
-                          <div className="rounded-2xl border border-gray-300 bg-white p-6 shadow-sm">
-                            <h2 className="mb-3 text-2xl font-bold text-utama">
+                          <div className="rounded-2xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 p-6 shadow-sm">
+                            <h2 className="mb-3 text-2xl font-bold text-utama dark:text-sky-200">
                               Hobi
                             </h2>
-                            <ul className="list-inside list-disc space-y-2 text-gray-600">
+                            <ul className="list-inside list-disc space-y-2 text-gray-600 dark:text-gray-400">
                               <li>
                                 Menggambar
                               </li>
@@ -53,11 +53,11 @@ export default function Tentang() {
                             </ul>
                           </div>
             
-                          <div className="rounded-2xl border border-gray-300 bg-white p-6 shadow-sm p-6">
-                            <h2 className="mb-3 text-2xl text-utama font-bold">
+                          <div className="rounded-2xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 p-6 shadow-sm p-6">
+                            <h2 className="mb-3 text-2xl text-utama dark:text-sky-200 font-bold">
                               Cita-Cita
                             </h2>
-                            <ul className="list-inside list-disc space-y-2 text-gray-600"><br></br>
+                            <ul className="list-inside list-disc space-y-2 text-gray-600 dark:text-gray-400"><br></br>
                             
                               <ol type="1" className="list-decimal pl-5 strong">
                                 <li>
@@ -83,7 +83,7 @@ export default function Tentang() {
                           </div>
                         </section>
             
-                  <section className="mt-10 textutama bg-white bg-latar rounded-xl rounded-full border-gray-300 shadow-sm p-5">
+                  <section className="mt-10 textutama bg-white dark:bg-gray-800 bg-latar dark:bg-gray-900 rounded-xl rounded-full border-gray-300 dark:border-gray-600 shadow-sm p-5">
                     <h2 className="mb-4 text-2xl font-bold textutama">Keahlian</h2>
                     <div className="grid gap-4 md:grid-cols-3">
                       {skills.map((skill) => (
@@ -93,10 +93,10 @@ export default function Tentang() {
                   </section>
             
                   <section>
-                    <div className="mt-10 textutama w-full max-w-auto bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
+                    <div className="mt-10 textutama w-full max-w-auto bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-200 dark:border-gray-700 p-6">
                       <h2 className="mb-4 text-2xl font-bold textutama">Jadwal Belajar</h2>
                       <div className="overflow-hidden rounded-md border border-gray-100">
-                        <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                        <table className="w-full text-left text-sm text-gray-700 dark:text-gray-300 border-collapse">
                           <thead>
                             <tr className="bg-[#243c5a] text-white font-semibold">
                               <th className="py-3 px-6 w-1/4">Hari</th>
@@ -106,10 +106,10 @@ export default function Tentang() {
                           </thead>
                           <tbody className="divide-y divide-gray-100">
                             {study.map((item) => (
-                              <tr key={item.day} className="bg-white hover:bg-gray-50 transition-colors">
-                                <td className="py-3.5 px-6 font-normal text-gray-600">{item.day}</td>
-                                <td className="py-3.5 px-6 font-normal text-gray-600">{item.time}</td>
-                                <td className="py-3.5 px-6 font-normal text-gray-600">{item.activity}</td>
+                              <tr key={item.day} className="bg-white dark:bg-gray-800 hover:bg-gray-50 transition-colors">
+                                <td className="py-3.5 px-6 font-normal text-gray-600 dark:text-gray-400">{item.day}</td>
+                                <td className="py-3.5 px-6 font-normal text-gray-600 dark:text-gray-400">{item.time}</td>
+                                <td className="py-3.5 px-6 font-normal text-gray-600 dark:text-gray-400">{item.activity}</td>
                               </tr>
                             ))}
                           </tbody>
