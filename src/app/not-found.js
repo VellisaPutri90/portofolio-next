@@ -7,7 +7,7 @@ export default function NotFound() {
                 <h1 className="text-6xl font-extrabold text-red-600 md:text-7xl">
                     404
                 </h1>
-                <h2 className="text-2xl font-bold text-utama dark:text-sky-200 md:text3xl">
+                <h2 className="text-2xl font-bold text-primary md:text3xl">
                     Oops! Halaman tidak ditemukan :(
                 </h2>
                 <p className="text-sm text-gray-500 md:text-base leading-relaxed">
