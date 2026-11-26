@@ -1,4 +1,5 @@
 import FormKontak from "@/components/FormKontak";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata = {
     title: "Kontak",
@@ -11,29 +12,27 @@ export default function Kontak() {
             <h1 className="text-3xl font-bold text-primary md:text-4xl">Kontak Saya</h1>
             <p className="mt-2 text-gray-600 dark:text-gray-400">Punya pertanyaan atau ingin bekerja sama? Isi form berikut.</p>
             
-            <div className="mt-8 grid gap-8 md:grid-cols-3 md:items-stretch">
-                
-                <section className="bg-card p-6 border border-border rounded-xl shadow-sm md:col-span-2">
+            <Card className="md:col-span-2">
+                <CardContent>
                     <FormKontak />
-                </section>
+                </CardContent>
+            </Card>
 
-                <aside className="rounded-xl border border-border bg-card p-6 shadow-sm space-y-4 flex flex-col">
-                    <h2 className="text-xl font-bold text-primary">Temukan saya di</h2>
-                    <div className="space-y-3">
-                        <div>
-                            <a href="https://github.com/VellisaPutri90" target="_blank" rel="noopener noreferrer" className="text-sm text-red-600 hover:underline">
-                                GitHub
-                            </a>
-                        </div>
-                        <div>
-                            <a href="mailto:vellisaputri30@gmail.com" className="text-sm text-red-600 hover:underline">
-                                vellisaputri30@gmail.com
-                            </a>
-                        </div>
-                    </div>
-                </aside>
-
-            </div>
+            <Card>
+                <CardHeader>
+                    <CardTitle className="text-2xl font-bold text-bold text-primary">Temukan Saya di</CardTitle>
+                </CardHeader>
+                    <CardContent>
+                        <ul className="space-y-2">
+                            <li>
+                                <a href="https://github.com/VellisaPutri90" target="_blank" className="text-aksen hover:underline">GitHub</a>
+                            </li>
+                            <li>
+                                <a href="mailto:vellisaputri30@gmail.com" className="text-aksen hover:underline">vellisaputri30@gmail.com</a>
+                            </li>
+                        </ul>
+                    </CardContent>
+            </Card>
         </main>
     );
 }
