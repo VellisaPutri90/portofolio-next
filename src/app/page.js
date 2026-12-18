@@ -9,6 +9,7 @@ const skills = [
   { nama: "HTML", level: "Menengah" },
   { nama: "CSS", level: "Menengah" },
   { nama: "Git dan Github", level: "Mahir" },
+  { nama: "desain poster dengan Canva", level: "Mahir" },
   { nama: "JavaScript", level: "Dasar" },
 ];
 
@@ -19,10 +20,11 @@ const study = [
 ];
 
 export default async function Home() {
-  const { data: skills } = await supabase
+  const { data: skill } = await supabase
     .from("skills")
     .select("*")
     .order("id");
+
   const { data: proyekTerbaru } = await supabase
     .from("projects")
     .select("*")
