@@ -6,7 +6,7 @@ import FormBukuTamu from "@/components/FormBukuTamu";
 
 export const metadata = {
     title: "Buku Tamu",
-    description: "Tinggalkan kesan atau sapaan untuk Riby Arta Dinata.",
+    description: "Tinggalkan kesan atau sapaan untuk Vellisa Putri.",
 };
 
 async function DaftarPesan() {
